@@ -4,3 +4,4 @@ pandas
 tqdm
 lxml
 matplotlib
+wordcloud
